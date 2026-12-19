@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import CommandPalette from './components/CommandPalette.jsx';
 import Experience from './components/Experience.jsx';
 import Hero from './components/Hero.jsx';
@@ -101,6 +102,8 @@ export default function App() {
       </main>
       <Footer />
       <CommandPalette open={palette} onClose={closePalette} />
+      {/* Visitor counts: Vercel dashboard → Analytics (cookie-free) */}
+      <Analytics />
     </>
   );
 }
