@@ -124,11 +124,11 @@ export const projects = [
     cat: 'risk',
     title: 'Quantitative Market Analysis Platform',
     summary:
-      'Nine-tab platform combining VaR/ES (historical, parametric, Monte Carlo), Black-Scholes pricing with five Greeks, and Fama-French four-factor regression with rolling backtests and 2008/COVID stress tests. Containerized on Google Cloud Run.',
+      'Nine-tab platform combining VaR/ES (historical, parametric, Monte Carlo), Black-Scholes pricing with five Greeks, and Fama-French four-factor regression with rolling backtests and 2008/COVID stress tests. Containerized with Docker.',
     kpi: { v: '9.3×', l: 'peak 2008 drawdown vs. VaR in stress replay', trend: 'up', good: false },
-    tags: ['Python', 'Streamlit', 'Docker', 'GCP'],
+    tags: ['Python', 'Streamlit', 'Docker', 'Vercel'],
     github: 'https://github.com/Dev2943/stock-market-dashboard',
-    demo: 'https://stock-market-dashboard-909492874362.us-central1.run.app',
+    demo: 'https://stock-market-dashboard-peach.vercel.app',
   },
   {
     id: 'funding-basis',
@@ -183,7 +183,7 @@ export const projects = [
     kpi: { v: '$0.52', l: 'early-exercise premium, ATM put', trend: 'up', good: true },
     tags: ['Python', 'Binomial trees', 'LSM Monte Carlo'],
     github: 'https://github.com/Dev2943/tree-pricer',
-    demo: 'https://tree-pricer-909492874362.us-central1.run.app',
+    demo: 'https://tree-pricer.vercel.app',
   },
   {
     id: 'bsm-pricer',
@@ -227,7 +227,7 @@ export const projects = [
     kpi: { v: '0.78', l: 'ROC-AUC, gradient boosting' },
     tags: ['Python', 'scikit-learn', 'Credit risk'],
     github: 'https://github.com/Dev2943/card-analytics',
-    demo: 'https://card-analytics-909492874362.us-central1.run.app',
+    demo: 'https://card-analytics.vercel.app',
   },
   {
     id: 'covid-healthcare-analytics',
@@ -236,9 +236,9 @@ export const projects = [
     summary:
       'Dash dashboard across 248 countries with Prophet forecasting and a Monte Carlo "Case-at-Risk" tail metric for hospital surge planning.',
     kpi: { v: '1,000', l: 'simulated outbreak paths per forecast' },
-    tags: ['Python', 'Prophet', 'Dash', 'GCP'],
+    tags: ['Python', 'Prophet', 'Dash', 'Docker'],
     github: 'https://github.com/Dev2943/covid-healthcare-analytics',
-    demo: 'https://covid-healthcare-analytics-909492874362.us-central1.run.app',
+    demo: 'https://covid-healthcare-analytics.vercel.app',
   },
   {
     id: 'restaurant-sentiment-analyzer',
