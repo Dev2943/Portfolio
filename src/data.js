@@ -117,7 +117,7 @@ export const projects = [
     ],
     tags: ['Python', 'SciPy', 'Gaussian copula', 'CDS pricing', 'SLSQP'],
     github: 'https://github.com/Dev2943/credit-system',
-    demo: null,
+    demo: 'https://credit-system-theta.vercel.app/',
   },
   {
     id: 'stock-market-dashboard',
@@ -138,8 +138,8 @@ export const projects = [
       'Tests whether the long-spot / short-perpetual basis trade survives real costs, using OKX data across five assets, strict no-lookahead signals and four-leg fee and slippage accounting. It does not: net returns go negative at taker fees, and the edge only appears below ~0.05% round-trip execution cost.',
     kpi: { v: '~0.05%', l: 'break-even round-trip cost' },
     tags: ['Python', 'pandas', 'Backtesting', 'Transaction costs'],
-    github: null, // https://github.com/Dev2943/funding-basis did not resolve; add the correct URL here
-    demo: null,
+    github: 'https://github.com/Dev2943/crypto-basis',
+    demo: 'https://crypto-basis.vercel.app/',
   },
   {
     id: 'monoculture-risk',
@@ -150,7 +150,7 @@ export const projects = [
     kpi: { v: '630', l: 'simulations (21 levels × 30 seeds)' },
     tags: ['Python', 'Agent-based modeling', 'Systemic risk'],
     github: 'https://github.com/Dev2943/monoculture-risk',
-    demo: null,
+    demo: 'https://monoculture-risk.vercel.app/',
   },
   {
     id: 'factor-model',
@@ -161,7 +161,7 @@ export const projects = [
     kpi: { v: '0.73', l: "correlation with Ken French's MOM factor" },
     tags: ['Python', 'statsmodels', 'Fama-MacBeth'],
     github: 'https://github.com/Dev2943/factor-model',
-    demo: null,
+    demo: 'https://factor-model.vercel.app/',
   },
   {
     id: 'costco-dcf-model',
@@ -172,7 +172,7 @@ export const projects = [
     kpi: { v: '6.3%', l: 'market-implied perpetual growth' },
     tags: ['Excel', 'DCF', 'Valuation'],
     github: 'https://github.com/Dev2943/costco-dcf-model',
-    demo: null,
+    demo: 'https://costco-dcf-model.vercel.app/',
   },
   {
     id: 'tree-pricer',
@@ -194,7 +194,7 @@ export const projects = [
     kpi: { v: '79', l: 'passing tests' },
     tags: ['Python', 'SciPy', 'Greeks', 'Implied vol'],
     github: 'https://github.com/Dev2943/bsm-pricer',
-    demo: null,
+    demo: 'https://bsm-pricer.vercel.app/',
   },
   {
     id: 'mc-pricer',
@@ -205,7 +205,7 @@ export const projects = [
     kpi: { v: '~85%', l: 'variance reduction', trend: 'down', good: true },
     tags: ['Python', 'NumPy', 'Variance reduction'],
     github: 'https://github.com/Dev2943/mc-pricer',
-    demo: null,
+    demo: 'https://mc-pricer.vercel.app/',
   },
   {
     id: 'var-calculator',
@@ -216,7 +216,7 @@ export const projects = [
     kpi: { v: '7–9×', l: 'stress loss vs. daily VaR', trend: 'up', good: false },
     tags: ['Python', 'Backtesting', 'Stress testing'],
     github: 'https://github.com/Dev2943/var-calculator',
-    demo: null,
+    demo: 'https://var-calculator-puce.vercel.app/',
   },
   {
     id: 'card-analytics',
