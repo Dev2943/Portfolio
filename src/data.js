@@ -85,7 +85,7 @@ export const projects = [
     ],
     tags: ['C++20', 'Low latency', 'Market microstructure', 'ITCH feed', 'WebSocket'],
     github: 'https://github.com/Dev2943/matching-engine',
-    demo: null,
+    demo: 'https://matching-engine-tau-neon.vercel.app/',
   },
   {
     id: 'predictive-trading-lab',
