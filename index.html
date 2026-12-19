@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Dev Golakiya · Quantitative Developer &amp; Data Scientist</title>
+    <meta
+      name="description"
+      content="Dev Golakiya: quantitative developer and data scientist (M.S. Business Analytics, UMass Amherst). Low-latency C++ trading systems, derivatives pricing, credit risk, and open-source work on mlpack and CVXPY."
+    />
+    <meta name="author" content="Dev Golakiya" />
+    <meta name="theme-color" content="#09090B" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="canonical" href="__SITE_URL__/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Dev Golakiya" />
+    <meta property="og:title" content="Dev Golakiya · Quantitative Developer &amp; Data Scientist" />
+    <meta property="og:description" content="Low-latency trading systems, derivatives pricing, credit risk and open-source numerical software." />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Dev Golakiya, quantitative developer and data scientist" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dev Golakiya · Quantitative Developer &amp; Data Scientist" />
+    <meta name="twitter:description" content="Low-latency trading systems, derivatives pricing, credit risk and open-source numerical software." />
+    <meta name="twitter:image" content="__SITE_URL__/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Dev Golakiya",
+        "url": "__SITE_URL__/",
+        "email": "mailto:devgolakiya07@gmail.com",
+        "jobTitle": "Quantitative Developer and Data Scientist",
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "University of Massachusetts Amherst" },
+          { "@type": "CollegeOrUniversity", "name": "Adani University" }
+        ],
+        "knowsAbout": ["Quantitative finance", "Algorithmic trading", "Derivatives pricing", "Risk management", "C++", "Python", "Machine learning", "Convex optimization"],
+        "sameAs": ["https://github.com/Dev2943", "https://www.linkedin.com/in/devgolakiya"]
+      }
+    </script>
+
+    <!-- Apply the saved theme before first paint; flag JS for scroll reveals -->
+    <script>
+      (function () {
+        var d = document.documentElement;
+        d.classList.add('js');
+        // GSAP will animate the hero name; fall back to the CSS animation if it hasn't loaded in 3.5s
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          d.classList.add('js-gs');
+          window.__gsFail = setTimeout(function () { d.classList.remove('js-gs'); }, 3500);
+        }
+        try {
+          var t = localStorage.getItem('theme');
+          if (t !== 'light' && t !== 'dark') t = 'dark';
+          d.dataset.theme = t;
+          if (t === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#EDEEF1');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"><!--app-html--></div>
+    <noscript><style>.js .rv { opacity: 1 !important; translate: none !important; }</style></noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
